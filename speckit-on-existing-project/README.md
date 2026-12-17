@@ -20,7 +20,7 @@ git clone https://github.com/StepByStepCoding/SpecKitDemo.git
 You need the .NET 10 SDK.
 
 ```
-cd SpecKitDemo/existing-project-booknest/start
+cd SpecKitDemo/speckit-on-existing-project/start
 dotnet test
 dotnet run --project src/BookNest
 ```
