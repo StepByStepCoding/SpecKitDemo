@@ -1,0 +1,16 @@
+@api = http://localhost:5080
+
+### See the books
+GET {{api}}/books
+
+### Borrow a book
+POST {{api}}/loans
+Content-Type: application/json
+
+{ "bookId": 1, "memberId": "m1" }
+
+### My active loans
+GET {{api}}/members/m1/loans
+
+### Return the loan
+POST {{api}}/loans/1/return
